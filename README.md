@@ -18,21 +18,21 @@ An Icosphere is made by recursively splitting the faces of an icosahedron (20 si
 
 The vast majority of this difference occurs from the first two splits when the larger faces have to distort more to reach the surface of the sphere (the have a larger excess).  Rather than split a face into 4 triangles, this code splits it into 9, and applies predistortion (based on excess) to minimize the XXX (what are we going to minimize? Variance?)
 
-Traditional   
-       /\               
-      /  \              
-     /____\               
-    /\    /\               
-   /  \  /  \               
-  /____\/____\    
-
- New way   
+    Traditional   
            /\               
           /  \              
          /____\               
         /\    /\               
        /  \  /  \               
-      /____\/____\ 
-     /\    /\    /\                
-    /  \  /  \  /  \               
-   /____\/____\/____\            
+      /____\/____\    
+    
+     New way   
+               /\               
+              /  \              
+             /____\               
+            /\    /\               
+           /  \  /  \               
+          /____\/____\ 
+         /\    /\    /\                
+        /  \  /  \  /  \               
+       /____\/____\/____\            
