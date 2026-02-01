@@ -26,6 +26,9 @@ end
 smallest = min(faceSize);
 biggest = max(faceSize);
 
-fprintf("For spilt %i, %5.2f%% diff in size. There are %i faces at this step\n", ii,(biggest-smallest)/smallest*100, numFace)
-
+fprintf("For spilt %i, %5.2f%% diff in size. There are %i faces at this step ", ii,(biggest-smallest)/smallest*100, numFace)
+%fprintf(" Total surface Area = %f\n", sum(faceSize)) % Used to make sure
+%surface calc is correct... 
 end
+
+%fprintf("4pi = %f\n", 4*pi)
