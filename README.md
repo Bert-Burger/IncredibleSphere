@@ -16,7 +16,7 @@ An Icosphere is made by recursively splitting the faces of an icosahedron (20 si
     For spilt 8, 30.06% diff in size. There are 1,310,720 faces at this step
     For spilt 9, 30.06% diff in size. There are 5,242,880 faces at this step
 
-The vast majority of this difference occurs from the first two splits when the larger faces have to distort more to reach the surface of the sphere (the have a larger excess).  Rather than split a face into 4 triangles, this code splits it into 9, and applies predistortion (based on excess) to minimize the XXX (what are we going to minimize? Variance?)
+The vast majority of this difference occurs from the first two splits when the larger faces have to distort more to reach the surface of the sphere (the have a larger [excess](https://mathworld.wolfram.com/SphericalExcess.html)).  Rather than split a face into 4 triangles, this code splits it into 9, and applies predistortion (based on excess) to minimize the XXX (what are we going to minimize? Variance?)
 
     Traditional   
            /\               
